@@ -9,7 +9,6 @@
 Executable: `/usr/local/bin/meteor`
 
 Arguments: `--settings settings/settings.json` 
-
 6. A browser window of your default browser opens. Wait.
 7. Wait some more.
 8. Just a little more.
