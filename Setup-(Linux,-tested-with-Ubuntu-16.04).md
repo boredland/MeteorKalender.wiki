@@ -5,10 +5,8 @@
 4. Paste and enter this into the terminal
 `meteor npm install --save bcrypt`
 5. Choose, if not already chosen, the "Meteor Linux" run configuration in the upper right and press the play-button. If it doesn't exist, create a new one:
-
-Executable: `/usr/local/bin/meteor`
-
-Arguments: `--settings settings/settings.json` 
+> Executable: `/usr/local/bin/meteor`
+> Arguments: `--settings settings/settings.json` 
 6. A browser window of your default browser opens. Wait.
 7. Wait some more.
 8. Just a little more.
