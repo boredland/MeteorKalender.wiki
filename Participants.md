@@ -1,5 +1,5 @@
 * Tobi Rohrer
-* Mustafa Emre Tekcam / Edit
+* Mustafa Emre Tekcam
 * Sezen Günes
 * Jonas Strassel
 * Sebastian Blam
@@ -8,4 +8,4 @@
 * Michel Kreche 
 * Jan Schipper
 * Furkan Yücel
-* Almedin Tahiri /Edit
+* Almedin Tahiri
