@@ -1,7 +1,7 @@
-**Cloud-Services:**
+Waffle (Kanban/Issues/Backlog): https://waffle.io/boredland/MeteorKalender/join
 
-Versionierung:	https://github.com/boredland/MeteorKalender
+Slack (Chat/Dokumente/Build-Infos): https://meteorkalender.slack.com
 
-Track/Backlog:	https://waffle.io/boredland/MeteorKalender
+Test-Deployment: https://meteorkalender.herokuapp.com/
 
-Chat:	https://meteorkalender.slack.com/
+Production-Deployment: https://meteorkalender.freeddns.org/
