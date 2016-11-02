@@ -8,14 +8,6 @@ Code-Bewertung insgesamt: [![Code Climate](https://codeclimate.com/github/boredl
 
 Test-Coverage (noch nicht gemessen): [![Test Coverage](https://codeclimate.com/github/boredland/MeteorKalender/badges/coverage.svg)](https://codeclimate.com/github/boredland/MeteorKalender/coverage)
 
-Waffle: https://waffle.io/boredland/MeteorKalender/join
-
-Slack: https://meteorkalender.slack.com
-
-Testing: https://meteorkalender.herokuapp.com/
-
-Production: https://meteorkalender.freeddns.org/
-
 ## Setup (Linux, tested with Ubuntu 16.04)
 1. Install Meteor
 `curl https://install.meteor.com/ | sh`
