@@ -8,5 +8,7 @@ Arguments: `--settings settings/settings.json`
 9. After some time, the meteor app should open in your default browser.
 
 Current issues:
+
 momentjs version 2.15.2 won't work on windows due to a bug.
+
 See: https://github.com/meteor/meteor/issues/7960
