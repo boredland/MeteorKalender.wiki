@@ -1,9 +1,9 @@
 Requirements:
 * JDK > 1.7
 * newest version of Android Studio
-* Availability of ANDROID_HOME 
+* Availability of ANDROID_HOME (LINUX!)
 * -- export ANDROID_HOME=~/Android/Sdk
-* -- echo "export ANDROID_HOME=~/Android/Sdk" >> ~/.bashrc
+* -- echo "export ANDROID_HOME=~/Android/Sdk" >> ~/.bashrc 
 * Android tools folder in local PATH
 * -- export PATH=${PATH}:${ANDROID_HOME}/tools
 * -- echo "export PATH=${PATH}:${ANDROID_HOME}/tools" >> ~/.bashrc
