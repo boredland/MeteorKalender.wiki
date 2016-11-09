@@ -1,7 +1,9 @@
 # Neues Feature auf Test commiten:
 
 1a. Wenn lokal Testbranch noch nicht ausgecheckt: Remote Testbranch auschecken (VCS -> Git -> Branches... -> Remote Branches -> origin/test -> checkout as new local branch)
+
 1b. Wenn lokal Testbranch schon ausgecheckt: Auf Branch Test wechseln (VCS -> Git -> Branches... -> Local Branches -> origin/test) -> checkout 
+
 2. Test branch lokal aktualisieren: VCS -> Git -> Pull -> Rebase!
 3. Veränderungen im Code machen (z.B. Features implementieren etc.)
 4. Lokal testen mit meteor run (Grüner Pfeil)
