@@ -15,3 +15,6 @@ if all requirements are met, simply execute the following commands in the projec
 * meteor run android
 
 dont forget to start your android virtual device before executing "meteor run android".
+
+usefull links:
+https://cordova.apache.org/docs/en/latest/guide/overview/
