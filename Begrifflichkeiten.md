@@ -5,4 +5,7 @@ Buchungen/Bookings
 Eine Buchung bezeichnet die von einem Studenten gebuchte Verfügbarkeit.
 
 Kalender
-In einem Kalender werden alle Verfügbarkeiten und Buchungen gespeichert.
+Das was den Endnutzern freigegeben wird.
+
+Overview
+Übersicht über Availabilities und Appointments.
