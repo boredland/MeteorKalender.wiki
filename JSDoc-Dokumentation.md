@@ -7,6 +7,9 @@ Durch JSDoc wird unser Code übersichtlicher und leichter zu verstehen sein.
 JSDoc wandelt eine Example.js Datei in ein HTML Datei um, diese kann dann per Browser aufgerufen werden, um eine detaillierte und übersichtliche Ansicht von unserem Code anzuzeigen.
 #
 **How to Install JSDoc**
+Habe eine bessere Methode zum installieren gefunden, dann braucht man keine eigenständige Instanz von Nodejs:
+`meteor npm install -g meteor-jsdoc`
+
 
 1. Man braucht erst einmal Node.js, falls man dies nicht hat, https://nodejs.org
 2. JSDoc von https://github.com/jsdoc3/jsdoc als ZIP herunterladen und entpacken
