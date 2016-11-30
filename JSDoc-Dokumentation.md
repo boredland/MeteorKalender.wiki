@@ -25,7 +25,7 @@ namespaces, classes, methods, method parameters, etc.
 
 Nachdem man eine Funktion erstellt hat wie zb.
 
-var addNumbers = function (number1, number2) {
+ var addNumbers = function (number1, number2) {
   return number1 + number2
 };
 
