@@ -8,14 +8,10 @@ JSDoc wandelt eine Example.js Datei in ein HTML Datei um, diese kann dann per Br
 #
 **How to Install JSDoc**
 
-Habe eine bessere Methode zum installieren gefunden, dann braucht man keine eigenständige Instanz von Nodejs:
 `meteor npm install -g meteor-jsdoc`
 
 
-1. Man braucht erst einmal Node.js, falls man dies nicht hat, https://nodejs.org
-2. JSDoc von https://github.com/jsdoc3/jsdoc als ZIP herunterladen und entpacken
-3. UNIX/Linux Systeme: Terminal öffnen -> cd <JSDoc Ordner> -> sudo npm install —save -g -> Fertig
-Windows System: ?
+
 
 Jetzt wurde JSDoc global auf dem Rechner installiert und kann im Terminal bzw. Webstorm durch die Eingabe von <jsdoc Example.js> aufgerufen werden um die Datei zu kompilieren.
 
