@@ -1,6 +1,7 @@
 1. Install Meteor from https://install.meteor.com/windows
 2. Clone the git repository in WebStorm using the git repo URL
-3. Open your cmd and type `meteor npm install --save bcrypt`
+3. Open your cmd and type `meteor npm install`
+4. Open your cmd and type `git submodule update --init --recursive`
 5. Create a new run configuration for Meteor. Make sure the `meteor.bat` is selected as run executable.
 Arguments: `--settings settings/settings.json` 
 6. Run the configuration
